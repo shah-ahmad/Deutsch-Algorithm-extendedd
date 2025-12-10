@@ -19,5 +19,6 @@ This project is an upgraded version of the basic Deutsch Algorithm implementatio
 Install Qiskit:
 pip install qiskit
 
-Open Jupyter Notebook and run:
-deutsch_algorithm_extended.ipynb
+Run the Python script directly:
+python deutsch_algorithm_extended.py
+
